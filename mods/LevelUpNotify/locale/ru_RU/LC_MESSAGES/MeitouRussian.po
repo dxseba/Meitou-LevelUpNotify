@@ -1,0 +1,273 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Top Left"
+msgstr "Слева вверху"
+
+msgid "Top Center"
+msgstr "По центру вверху"
+
+msgid "Top Right"
+msgstr "Справа вверху"
+
+msgid "Middle Left"
+msgstr "Слева по центру"
+
+msgid "Middle Right"
+msgstr "Справа по центру"
+
+msgid "Bottom Left"
+msgstr "Слева внизу"
+
+msgid "Bottom Center"
+msgstr "По центру внизу"
+
+msgid "Bottom Right"
+msgstr "Справа внизу"
+
+msgid "Notifications"
+msgstr "Уведомления"
+
+msgid "Turns level up notifications on or off"
+msgstr "Включает или выключает уведомления уровня"
+
+msgid "Time Shown (s)"
+msgstr "Время показывается (s)"
+
+msgid "How long each notification stays on screen, both fades included"
+msgstr "Как долго каждое уведомление остается на экране, оба выцветают"
+
+msgid "Fade (s)"
+msgstr "Фаде (с)"
+
+msgid "Fade in and fade out length, each (at most half the time shown)"
+msgstr "Устанавливается и выцветает длина, каждая (в большинстве случаев в половине показанного времени)"
+
+msgid "Every N levels"
+msgstr "Все N уровней"
+
+msgid "Only every Nth level. 1 = all, 5 = levels 5, 10, 15..."
+msgstr "Только каждый N-й уровень. 1 = все, 5 = уровни 5, 10, 15..."
+
+msgid "Position"
+msgstr "Позиция"
+
+msgid "Which part of the screen the notifications appear in"
+msgstr "В какой части экрана появляются уведомления"
+
+msgid "Offset X"
+msgstr "Скриншоты X"
+
+msgid "Distance in pixels from the screen edge (at the reference height); ignored when centred"
+msgstr "Расстояние в пикселях от края экрана (на контрольной высоте); игнорируется при центрировании"
+
+msgid "Offset Y"
+msgstr "Скидка Y"
+
+msgid "Color"
+msgstr "цвет"
+
+msgid "Color of the level up text"
+msgstr "Цвет текста для повышения уровня"
+
+msgid "Custom Color (ARGB)"
+msgstr "Пользовательский цвет (ARGB)"
+
+msgid "Any text color as #AARRGGBB hex, as the original's textColor"
+msgstr "Любой цвет текста как #AARRGGBB hex, как текст оригинала"
+
+msgid "Opacity (%)"
+msgstr "Непрозрачность (%)"
+
+msgid "How see-through the text is. 100 = solid"
+msgstr "Как просмотреть текст. 100 = твердое"
+
+msgid "UI Scale"
+msgstr "Шкала UI"
+
+msgid "Scales everything up or down. 1.0 = normal"
+msgstr "Расширяет все вверх или вниз. 1.0 = нормальный"
+
+msgid "Font Size"
+msgstr "Размер шрифта"
+
+msgid "Text height in pixels at the reference height, before the UI scale"
+msgstr "Высота текста в пикселях на контрольной высоте, до масштаба пользовательского интерфейса"
+
+msgid "Hide with game UI"
+msgstr "Спрячьтесь от игры UI"
+
+msgid "Hide notifications while the game interface is hidden"
+msgstr "Скрыть уведомления, пока спрятан интерфейс игры"
+
+msgid "Whole squad (off = selected only)"
+msgstr "Целый отряд (off = только избранный)"
+
+msgid "Everyone in your squad, or only the selected character"
+msgstr "Все в вашем отряде или только выбранный персонаж"
+
+msgid "Most on screen"
+msgstr "Большинство на экране"
+
+msgid "Most notifications on screen at once; the oldest is removed first"
+msgstr "Большинство уведомлений сразу на экране; самое старое удаляется первым"
+
+msgid "Check every (ms)"
+msgstr "Проверить все (мс)"
+
+msgid "How often character stats are checked"
+msgstr "Как часто проверяется статистика персонажей"
+
+msgid "Preview"
+msgstr "Предварительный просмотр"
+
+msgid "Show Preview"
+msgstr "Превью Show Preview"
+
+msgid "Shows a sample notification with the current settings"
+msgstr "Показывает образец уведомления с текущими настройками"
+
+msgid "Layout (ini only in the original)"
+msgstr "Логотип (только в оригинале)"
+
+msgid "Scale with screen height"
+msgstr "Шкала с высотой экрана"
+
+msgid "Scales every size by screen height / reference height"
+msgstr "Масштабируем каждый размер по высоте экрана / эталонной высоте"
+
+msgid "Reference height"
+msgstr "Ссылочная высота"
+
+msgid "Screen height the pixel sizes are given at"
+msgstr "Высота экрана, размеры пикселей приведены в"
+
+msgid "Box width"
+msgstr "Ширина коробки"
+
+msgid "Notification box width in pixels at the reference height"
+msgstr "Ширина поля уведомлений в пикселях на высоте отсчета"
+
+msgid "Box height"
+msgstr "Коробка высота"
+
+msgid "Notification box height in pixels at the reference height"
+msgstr "Высота ящика уведомлений в пикселях на контрольной высоте"
+
+msgid "Box gap"
+msgstr "Зазор в коробке"
+
+msgid "Gap between stacked boxes in pixels at the reference height"
+msgstr "Разрыв между сложенными ящиками в пикселях на контрольной высоте"
+
+msgid "Skills - switch off to mute"
+msgstr "Навыки - выключите на немой"
+
+msgid "Switch off to stop notifications for this skill"
+msgstr "Отключите, чтобы остановить уведомления для этого навыка"
+
+msgid "Strength"
+msgstr "Сила"
+
+msgid "Melee Attack"
+msgstr "Нападение Мели"
+
+msgid "Labouring"
+msgstr "Трудолюбие"
+
+msgid "Science"
+msgstr "Наука"
+
+msgid "Engineering"
+msgstr "Инженерная инженерия"
+
+msgid "Robotics"
+msgstr "робототехника"
+
+msgid "Weapon Smith"
+msgstr "Оружейник"
+
+msgid "Armour Smith"
+msgstr "Бронник"
+
+msgid "Field Medic"
+msgstr "Полевой врач"
+
+msgid "Thievery"
+msgstr "Воровство"
+
+msgid "Turrets"
+msgstr "Башни"
+
+msgid "Farming"
+msgstr "Сельское хозяйство"
+
+msgid "Cooking"
+msgstr "готовить"
+
+msgid "Stealth"
+msgstr "Ненависть"
+
+msgid "Athletics"
+msgstr "Легкая атлетика"
+
+msgid "Dexterity"
+msgstr "Ловкость"
+
+msgid "Melee Defence"
+msgstr "Оборона Мели"
+
+msgid "Toughness"
+msgstr "Стойкость"
+
+msgid "Assassination"
+msgstr "Убийство"
+
+msgid "Swimming"
+msgstr "купаться"
+
+msgid "Perception"
+msgstr "Восприятие"
+
+msgid "Katanas"
+msgstr "Катаны"
+
+msgid "Sabres"
+msgstr "Сабли"
+
+msgid "Hackers"
+msgstr "Хакеры"
+
+msgid "Heavy Weapons"
+msgstr "Тяжелое оружие"
+
+msgid "Blunt"
+msgstr "Блант"
+
+msgid "Martial Arts"
+msgstr "Боевые искусства"
+
+msgid "Dodge"
+msgstr "увернуться"
+
+msgid "Polearms"
+msgstr "Полярмы"
+
+msgid "Crossbows"
+msgstr "арбалеты"
+
+msgid "Friendly Fire"
+msgstr "Дружелюбный огонь"
+
+msgid "Lockpicking"
+msgstr "Прямая игра"
+
+msgid "Crossbow Smith"
+msgstr "Мастер арбалетов"
+
+
+
+msgid "Preview: Athletics Lv.42"
+msgstr "Оригинальное название: Athletics Lv.42"

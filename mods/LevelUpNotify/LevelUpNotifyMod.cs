@@ -11,6 +11,7 @@ public sealed class LevelUpNotifyMod : IMod
 {
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         var settings = new LevelUpSettings();
         context.AddSettings(settings);
         context.RegisterSnapshotExtra<LevelFeed>("levels-v1", new PortNetwork.ViewCodec<LevelFeed>());
